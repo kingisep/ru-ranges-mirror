@@ -10173,7 +10173,6 @@
 /ip firewall address-list add list=RU address=195.62.52.0/23 comment=RIPE-RU
 /ip firewall address-list add list=RU address=195.62.54.0/23 comment=RIPE-RU
 /ip firewall address-list add list=RU address=195.62.58.0/23 comment=RIPE-RU
-/ip firewall address-list add list=RU address=195.62.60.0/24 comment=RIPE-RU
 /ip firewall address-list add list=RU address=195.62.61.0/24 comment=RIPE-RU
 /ip firewall address-list add list=RU address=195.62.62.0/23 comment=RIPE-RU
 /ip firewall address-list add list=RU address=195.62.70.0/23 comment=RIPE-RU
