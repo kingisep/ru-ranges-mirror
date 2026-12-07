@@ -6143,6 +6143,7 @@
 /ip firewall address-list add list=RU address=157.228.96.0/24 comment=RIPE-RU
 /ip firewall address-list add list=RU address=157.228.97.0/24 comment=RIPE-RU
 /ip firewall address-list add list=RU address=157.228.98.0/24 comment=RIPE-RU
+/ip firewall address-list add list=RU address=157.228.99.0/24 comment=RIPE-RU
 /ip firewall address-list add list=RU address=158.46.0.0/16 comment=RIPE-RU
 /ip firewall address-list add list=RU address=158.58.128.0/21 comment=RIPE-RU
 /ip firewall address-list add list=RU address=158.160.0.0/16 comment=RIPE-RU
