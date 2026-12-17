@@ -5925,6 +5925,8 @@
 /ip firewall address-list add list=RU address=137.22.159.0/24 comment=RIPE-RU
 /ip firewall address-list add list=RU address=137.44.128.0/19 comment=RIPE-RU
 /ip firewall address-list add list=RU address=137.44.160.0/21 comment=RIPE-RU
+/ip firewall address-list add list=RU address=137.44.192.0/20 comment=RIPE-RU
+/ip firewall address-list add list=RU address=137.44.208.0/21 comment=RIPE-RU
 /ip firewall address-list add list=RU address=137.44.228.0/22 comment=RIPE-RU
 /ip firewall address-list add list=RU address=137.44.232.0/21 comment=RIPE-RU
 /ip firewall address-list add list=RU address=137.44.240.0/20 comment=RIPE-RU
