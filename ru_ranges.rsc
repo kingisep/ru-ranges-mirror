@@ -6039,7 +6039,10 @@
 /ip firewall address-list add list=RU address=147.78.8.0/22 comment=RIPE-RU
 /ip firewall address-list add list=RU address=147.78.180.0/22 comment=RIPE-RU
 /ip firewall address-list add list=RU address=147.78.188.0/22 comment=RIPE-RU
-/ip firewall address-list add list=RU address=147.138.224.0/19 comment=RIPE-RU
+/ip firewall address-list add list=RU address=147.138.224.0/22 comment=RIPE-RU
+/ip firewall address-list add list=RU address=147.138.228.0/22 comment=RIPE-RU
+/ip firewall address-list add list=RU address=147.138.232.0/21 comment=RIPE-RU
+/ip firewall address-list add list=RU address=147.138.240.0/20 comment=RIPE-RU
 /ip firewall address-list add list=RU address=149.62.0.0/19 comment=RIPE-RU
 /ip firewall address-list add list=RU address=149.62.48.0/21 comment=RIPE-RU
 /ip firewall address-list add list=RU address=149.62.160.0/21 comment=RIPE-RU
