@@ -3462,6 +3462,7 @@
 /ip firewall address-list add list=RU address=91.200.28.0/22 comment=RIPE-RU
 /ip firewall address-list add list=RU address=91.200.44.0/22 comment=RIPE-RU
 /ip firewall address-list add list=RU address=91.200.62.0/24 comment=RIPE-RU
+/ip firewall address-list add list=RU address=91.200.75.0/24 comment=RIPE-RU
 /ip firewall address-list add list=RU address=91.200.84.0/24 comment=RIPE-RU
 /ip firewall address-list add list=RU address=91.200.85.0/24 comment=RIPE-RU
 /ip firewall address-list add list=RU address=91.200.86.0/23 comment=RIPE-RU
@@ -6169,7 +6170,10 @@
 /ip firewall address-list add list=RU address=159.194.200.0/21 comment=RIPE-RU
 /ip firewall address-list add list=RU address=159.194.208.0/20 comment=RIPE-RU
 /ip firewall address-list add list=RU address=159.194.224.0/19 comment=RIPE-RU
-/ip firewall address-list add list=RU address=159.200.0.0/19 comment=RIPE-RU
+/ip firewall address-list add list=RU address=159.200.0.0/20 comment=RIPE-RU
+/ip firewall address-list add list=RU address=159.200.16.0/22 comment=RIPE-RU
+/ip firewall address-list add list=RU address=159.200.20.0/22 comment=RIPE-RU
+/ip firewall address-list add list=RU address=159.200.24.0/21 comment=RIPE-RU
 /ip firewall address-list add list=RU address=159.200.32.0/19 comment=RIPE-RU
 /ip firewall address-list add list=RU address=159.200.80.0/21 comment=RIPE-RU
 /ip firewall address-list add list=RU address=159.200.88.0/21 comment=RIPE-RU
@@ -6334,6 +6338,7 @@
 /ip firewall address-list add list=RU address=176.99.64.0/19 comment=RIPE-RU
 /ip firewall address-list add list=RU address=176.99.96.0/19 comment=RIPE-RU
 /ip firewall address-list add list=RU address=176.99.128.0/17 comment=RIPE-RU
+/ip firewall address-list add list=RU address=176.100.56.0/21 comment=RIPE-RU
 /ip firewall address-list add list=RU address=176.100.64.0/18 comment=RIPE-RU
 /ip firewall address-list add list=RU address=176.100.128.0/19 comment=RIPE-RU
 /ip firewall address-list add list=RU address=176.100.216.0/21 comment=RIPE-RU
